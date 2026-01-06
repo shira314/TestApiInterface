@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Model">
+      <HintPath>..\..\Kasi DecorA project\MyService\bin\Debug\net8.0\Model.dll</HintPath>
+    </Reference>
+    <Reference Include="MyService">
+      <HintPath>..\..\Kasi DecorA project\MyService\bin\Debug\net8.0\MyService.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
